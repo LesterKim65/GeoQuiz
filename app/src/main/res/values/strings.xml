@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">GeoQuiz</string>
+
+    <!-- Button Labels -->
+    <string name="true_button">TRUE</string>
+    <string name="false_button">FALSE</string>
+    <string name="next_button">Next</string>
+    <string name="previous_button">Previous</string>
+    <string name="cheat_button">Cheat</string>
+    <string name="show_answer_button">Show Answer</string>
+    <string name="back_button">Back</string>
+
+    <!-- Questions -->
+    <string name="question_asia">Canberra is the capital of Australia.</string>
+    <string name="question_mideast">The Suez Canal connects the Atlantic and Pacific Oceans.</string>
+    <string name="question_africa">The source of the Nile River is in Egypt.</string>
+    <string name="question_americas">The Great Barrier Reef is located off the coast of Australia.</string>
+    <string name="question_oceans">Brazil is the most populous country in South America.</string>
+
+    <!-- Cheat Activity -->
+    <string name="warning_text">Are you sure you want to cheat?</string>
+    <string name="answer_prompt">The correct answer is:</string>
+
+    <!-- UI Labels -->
+    <string name="score_label">Score: 0</string>
+
+    <!-- Toast Messages -->
+    <string name="correct_toast">Correct!</string>
+    <string name="incorrect_toast">Incorrect.</string>
+    <string name="already_answered_toast">You have already answered this question.</string>
+    <string name="cheat_used_toast">Cheating is not an option.</string>
+    <string name="quiz_complete_toast">Quiz Complete! Your final score is: </string>
+
+</resources>
